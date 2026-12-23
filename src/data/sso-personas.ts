@@ -1,0 +1,90 @@
+import { OfficeSize, SsoPersona } from "@/types/kb";
+
+export const OFFICE_SIZE_META: Record<
+  OfficeSize,
+  { label: string; short: string; description: string; badgeColor: string }
+> = {
+  PEA_HQ: {
+    label: "สำนักงานใหญ่ (กฟญ.)",
+    short: "กฟญ.",
+    description: "สายงานนโยบาย มาตรฐานกลาง และอำนาจอนุมัติระดับผู้ว่าการ/รองผู้ว่าการ",
+    badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
+  },
+  PEA_REGION: {
+    label: "การไฟฟ้าเขต (กฟข.)",
+    short: "กฟข.",
+    description: "กำกับดูแลระดับเขต อำนาจอนุมัติวงเงินระดับเขตและงานระบบจำหน่ายหลัก",
+    badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
+  },
+  PEA_PROVINCE: {
+    label: "การไฟฟ้าจังหวัด (กฟจ.)",
+    short: "กฟจ.",
+    description: "บริหารจัดการระดับจังหวัด อำนาจอนุมัติจัดซื้อ/นิติกรรมระดับจังหวัด",
+    badgeColor: "bg-amber-100 text-amber-900 border-amber-200",
+  },
+  PEA_BRANCH: {
+    label: "การไฟฟ้าสาขา (กฟส.)",
+    short: "กฟส.",
+    description: "หน่วยปฏิบัติการหน้างาน ดูแลลูกค้า ระบบจำหน่าย และงานซ่อมบำรุงพื้นที่",
+    badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
+  },
+};
+
+export const SSO_PERSONAS: SsoPersona[] = [
+  {
+    id: "persona-branch",
+    employeeCode: "504821",
+    fullName: "นายสมชาย วัฒนากิจ",
+    shortName: "สมชาย",
+    position: "วิศวกรปฏิบัติการ",
+    level: "ระดับ 6",
+    department: "แผนกปฏิบัติการและบำรุงรักษา",
+    officeSize: "PEA_BRANCH",
+    officeLabel: "การไฟฟ้าส่วนภูมิภาคสาขา (กฟส.)",
+    officeShort: "กฟส.",
+    authoritySummary: "ผจก.กฟส. อนุมัติจัดซื้อกรณีเร่งด่วนไม่เกิน 100,000 บาท • แจ้งความคดีละเมิดไม่เกิน 200,000 บาท",
+    avatarEmoji: "👷",
+  },
+  {
+    id: "persona-province",
+    employeeCode: "482190",
+    fullName: "นางสาววิภา ศรีสุวรรณ",
+    shortName: "วิภา",
+    position: "หัวหน้าแผนกพัสดุและจัดซื้อ",
+    level: "ระดับ 8",
+    department: "แผนกบริหารงานทั่วไปและพัสดุ",
+    officeSize: "PEA_PROVINCE",
+    officeLabel: "การไฟฟ้าส่วนภูมิภาคจังหวัด (กฟจ.)",
+    officeShort: "กฟจ.",
+    authoritySummary: "ผจก.กฟจ. อนุมัติจัดซื้อกรณีเร่งด่วนไม่เกิน 500,000 บาท • ทำสัญญาเช่า/จ้างไม่เกิน 1,000,000 บาท",
+    avatarEmoji: "💼",
+  },
+  {
+    id: "persona-region",
+    employeeCode: "421005",
+    fullName: "นายเกรียงไกร มั่นคง",
+    shortName: "เกรียงไกร",
+    position: "ผู้ช่วยผู้อำนวยการฝ่ายวิศวกรรม",
+    level: "ระดับ 10",
+    department: "ฝ่ายปฏิบัติการและบำรุงรักษา เขต 1",
+    officeSize: "PEA_REGION",
+    officeLabel: "การไฟฟ้าส่วนภูมิภาคเขต (กฟข.)",
+    officeShort: "กฟข.",
+    authoritySummary: "ผอ.กฟข. อนุมัติจัดซื้อกรณีเร่งด่วนไม่เกิน 2,000,000 บาท • อนุมัติดับไฟสายส่ง 115 kV ระดับเขต",
+    avatarEmoji: "🏛️",
+  },
+  {
+    id: "persona-hq",
+    employeeCode: "450312",
+    fullName: "นางสุดา รัตนพงศ์",
+    shortName: "สุดา",
+    position: "นักวิเคราะห์นโยบายและแผน",
+    level: "ระดับ 9",
+    department: "ฝ่ายวางแผนและนโยบายองค์กร",
+    officeSize: "PEA_HQ",
+    officeLabel: "สำนักงานใหญ่ (กฟญ.)",
+    officeShort: "กฟญ.",
+    authoritySummary: "ระดับ ผอ.ฝ่าย/รองผู้ว่าการ อนุมัติเกิน 2,000,000 บาท • ออกคำสั่ง/ปรับปรุงหลักเกณฑ์ระดับองค์กร",
+    avatarEmoji: "🏢",
+  },
+];
